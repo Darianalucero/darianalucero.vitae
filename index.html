@@ -45,11 +45,8 @@
                 <li>Oratoria básica</li>
             </ul>
         </section>
-
-    </main>
-<body>
-   < html>
-    
+</main>
+     <!-- HTML DEL BOT ROSA -->
     <button id="chat-toggle">💬</button>
 
     <div id="chat-window">
@@ -58,13 +55,15 @@
             <button id="chat-close">✖</button>
         </div>
         <div id="chat-messages">
-            <div class="bot-msg">¡Hola! Soy el bot de Dariana. Pregúntame sobre la experiencia y habilidades de dariana. 💕</div>
+            <div class="bot-msg">¡Hola! Soy el bot de Dariana. Pregúntame sobre su experiencia y habilidades. 💕</div>
         </div>
         <div class="chat-input-area">
             <input type="text" id="chat-input" placeholder="Escribe tu pregunta...">
             <button id="chat-send">Enviar</button>
         </div>
     </div>
+
+    <!-- JAVASCRIPT DEL BOT -->
     <script>
         document.addEventListener('DOMContentLoaded', function() {
             const toggleBtn = document.getElementById('chat-toggle');
@@ -85,11 +84,11 @@
                 },
                 {
                     palabrasClave: ['contacto', 'email', 'correo', 'hablar', 'contactar'],
-                    respuesta: 'Puedes contactarme en [dalucero.asstinform@gmail.com] o a través de mi perfil de LinkedIn [enlace].' // <-- ¡CAMBIA ESTO POR TU CORREO!
+                    respuesta: 'Puedes contactarme en dalucero.asstinform@gmail.com'
                 },
                 {
                     palabrasClave: ['estudios', 'educación', 'formación', 'carrera'],
-                    respuesta: 'Actualmente me encuentro en formación como Analista y Diseñadora de Sistemas.'
+                    respuesta: 'Actualmente me encuentro en formación como Analista y Diseñadora de Sistemas, proximamente ingeniera en informatica.'
                 },
                 {
                     palabrasClave: ['proyectos', 'portfolio'],
@@ -138,3 +137,5 @@
             });
         });
     </script>
+</body>
+</html>
