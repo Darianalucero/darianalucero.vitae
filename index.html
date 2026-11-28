@@ -6,6 +6,48 @@
     <title>Dariana Solxire Lucero Aguilarte</title>
     <meta name="description" content="Portafolio personal de Dariana Solxire Lucero Aguilarte, Analista y diseñadora de sistemas en formación.">
     <link rel="stylesheet" href="style.css">
+        <style>
+        #chat-toggle {
+            position: fixed; bottom: 20px; right: 20px; width: 60px; height: 60px;
+            border-radius: 50%; background: linear-gradient(135deg, #ff8fb1, #ff5c8a);
+            color: white; border: none; cursor: pointer; font-size: 26px;
+            box-shadow: 0 4px 15px rgba(255, 92, 138, 0.5);
+            transition: transform 0.2s ease, box-shadow 0.2s ease; z-index: 1000;
+        }
+        #chat-toggle:hover { transform: scale(1.1); box-shadow: 0 6px 20px rgba(255, 92, 138, 0.7); }
+        #chat-window {
+            display: none; position: fixed; bottom: 90px; right: 20px; width: 320px; height: 450px;
+            background: #fff5f8; border: 2px solid #ffc2d6; border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(255, 143, 177, 0.35); z-index: 1000;
+            flex-direction: column; overflow: hidden; font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        #chat-window .chat-header {
+            background: linear-gradient(135deg, #ff8fb1, #ff5c8a); color: white;
+            padding: 14px 16px; display: flex; justify-content: space-between;
+            align-items: center; font-weight: bold; font-size: 15px;
+        }
+        #chat-close { background: none; border: none; color: white; font-size: 16px; cursor: pointer; transition: transform 0.2s; }
+        #chat-close:hover { transform: rotate(90deg); }
+        #chat-messages {
+            flex: 1; padding: 12px; overflow-y: auto; display: flex;
+            flex-direction: column; gap: 8px; background: #fff5f8;
+        }
+        #chat-messages div { max-width: 80%; padding: 9px 12px; border-radius: 15px; font-size: 14px; line-height: 1.4; word-wrap: break-word; animation: fadeIn 0.25s ease; }
+        #chat-messages div.bot-msg { background: #ffe1ea; color: #7a2a45; align-self: flex-start; border-bottom-left-radius: 4px; }
+        #chat-messages div.user-msg { background: linear-gradient(135deg, #ff8fb1, #ff5c8a); color: white; align-self: flex-end; border-bottom-right-radius: 4px; }
+        .chat-input-area { display: flex; padding: 10px; border-top: 1px solid #ffd6e3; background: #ffeaf1; }
+        #chat-input {
+            flex: 1; padding: 10px 12px; border: 1px solid #ffc2d6; border-radius: 20px;
+            outline: none; font-size: 14px; background: white; color: #7a2a45;
+        }
+        #chat-input:focus { border-color: #ff5c8a; box-shadow: 0 0 0 3px rgba(255, 92, 138, 0.15); }
+        #chat-send {
+            margin-left: 8px; padding: 10px 16px; background: linear-gradient(135deg, #ff8fb1, #ff5c8a);
+            color: white; border: none; border-radius: 20px; cursor: pointer; font-weight: bold;
+        }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+        @media (max-width: 480px) { #chat-window { width: calc(100% - 20px); right: 10px; bottom: 80px; height: 70vh; } }
+    </style>
 </head>
 <body>
     <main class="contenedor">
